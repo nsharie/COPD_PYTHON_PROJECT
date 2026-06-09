@@ -100,7 +100,8 @@ python predict.py
 
 ## Notes
 
-- `app.py` uses `copd_model.h5` for predictions. If the model file is missing, the app will still launch but predictions may fail.
+- `app.py` uses `.h5` model files for predictions. If no model file is found, the app will still launch but predictions may fail.
+- `models_config.json` can map each model file to an algorithm name such as `CNN`, `SVM`, or `Random Forest`. The Streamlit UI now uses these algorithm names in comparison charts.
 - `train.py` requires a `dataset` directory structured for Keras `flow_from_directory`.
 - `predict.py` requires `copd_model.h5` and `test_xray.jpg`.
 
